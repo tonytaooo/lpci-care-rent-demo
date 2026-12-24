@@ -26,7 +26,7 @@ const VIEWS = {
   settings: { mod: vSettings, title: '系统设置', sec: '治理' },
 };
 const NAV = [
-  { solo: ['dashboard', '驾驶舱', 'dash:0'] },
+  { solo: [['dashboard', '驾驶舱', '', '']] },
   { sec: '业务办理', items: [['residents', '老人档案', 'residents'], ['assessments', '失能评估', 'assess']] },
   { sec: '租约中心', items: [['orders', '租约管理', 'orders', 'orders'], ['services', '服务工单', 'services', 'wo']] },
   { sec: '资产财务', items: [['devices', '设备目录', 'devices'], ['inventory', '库存仓库', 'inventory', 'deliver'], ['billing', '计费结算', 'billing', 'fin']] },
